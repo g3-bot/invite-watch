@@ -1,0 +1,12 @@
+{
+  "name": "invite-watch",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "npx wrangler@latest deploy",
+    "test": "node test.mjs"
+  },
+  "dependencies": {
+    "worker-mailer": "1.3.0"
+  }
+}

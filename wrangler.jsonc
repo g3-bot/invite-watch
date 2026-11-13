@@ -1,0 +1,18 @@
+{
+  "name": "invite-watch",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-10-24",
+  "workers_dev": true,
+  "kv_namespaces": [
+    // 把 id 换成你自己创建的 KV 的 id（见 README 第 3 步）
+    { "binding": "STATE", "id": "在这里填你的KV命名空间id" }
+  ],
+  "vars": {
+    // 要监控的邀请：填邀请码，或者整条链接，比如 https://discord.gg/xxxx
+    "INVITE": "在这里填邀请链接",
+    // 发信邮箱的 SMTP 服务器。QQ 邮箱是 smtp.qq.com，163 是 smtp.163.com
+    "SMTP_HOST": "smtp.qq.com"
+  },
+  // 每 3 分钟检测一次
+  "triggers": { "crons": ["*/3 * * * *"] }
+}
